@@ -13,3 +13,8 @@ def about(request):
 
 def show_task(request): 
     return HttpResponse("This is our task page")
+
+def show_specific_task(reqest,id):
+    print("id ", id)
+    print("id type " ,type(id))
+    return HttpResponse("this is specific task page")
